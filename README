@@ -1,4 +1,4 @@
-PHPCSV Guestbook version 0.99.8
+PHPCSV Guestbook version 0.99.9
 
 Simple php guestbook/feedback form with csv file data storage.
 
@@ -17,9 +17,9 @@ Features:
   - Feedback form mode
 
 Working example:
- http://zlaxyi.soundragon.su/gb
+ https://is3.ussr.win/zlaxyi/gb
 
-PHPCSV Guestbook requires PHP 5.0 or higher version.
+PHPCSV Guestbook requires PHP 8.0 or higher version.
 
 Installation:
 
